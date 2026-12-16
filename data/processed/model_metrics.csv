@@ -1,0 +1,5 @@
+model_name,mae,rmse,mape,r2_score
+Random Forest Regressor,12353.03,14828.85,0.2458,0.67
+Gradient Boosting Regressor,13332.94,16147.95,0.273,0.609
+Ridge Regression,13448.6,16641.58,0.3156,0.584
+Seasonal Baseline (Lag-12),15444.18,18932.1,0.2486,0.462
