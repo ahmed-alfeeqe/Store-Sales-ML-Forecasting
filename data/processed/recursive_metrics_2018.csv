@@ -1,0 +1,5 @@
+model_name,mae,rmse,mape,r2_score
+XGBoost Regressor,11355.87,14347.57,0.2715,0.691
+Random Forest Regressor,12817.21,16002.83,0.243,0.616
+KNN Regressor,13418.76,18299.56,0.202,0.497
+Decision Tree Regressor,14361.63,18824.53,0.3012,0.468

@@ -3,5 +3,6 @@ pandas
 scipy
 matplotlib
 scikit-learn
+xgboost-cpu
 ipykernel
 nbformat
